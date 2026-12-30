@@ -6,9 +6,9 @@ I'm also exploring DevOps, cloud infrastructure and AI tools.
 
 ## Selected projects
 
-**NEXA AI** · Next.js, FastAPI, PostgreSQL, Qdrant
+**NEXA AI** · LangChain, LangGraph, Qdrant, FastAPI
 
-I built a document assistant that searches only the files each user can access. Readers can open a citation to check the exact passage or spreadsheet row behind an answer.
+I built a RAG assistant that uses multilingual embeddings to search only the documents you can access. It links answers to specific passages or spreadsheet rows and tells you when the sources don’t cover your question.
 
 **[GrowthFlow](https://github.com/ariatapin/GrowthFlow)** · TypeScript, Next.js, Prisma, SQLite
 
