@@ -6,6 +6,10 @@ I'm also exploring DevOps, cloud infrastructure and AI tools.
 
 ## Selected projects
 
+**NEXA AI** · Next.js, FastAPI, PostgreSQL, Qdrant
+
+I built a document assistant that searches only the files each user can access. Readers can open a citation to check the exact passage or spreadsheet row behind an answer.
+
 **[GrowthFlow](https://github.com/ariatapin/GrowthFlow)** · TypeScript, Next.js, Prisma, SQLite
 
 What if a customer replies one minute before a scheduled email? GrowthFlow stops the follow-up and gives the sales team a task to read the reply.
