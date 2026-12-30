@@ -33,6 +33,6 @@ A buyer orders produce from several sellers in one checkout. Toko Tani splits th
 - **Backend and web** — TypeScript, JavaScript, Python, PHP, Laravel, React, Next.js
 - **Databases** — PostgreSQL, MySQL, SQLite
 - **DevOps and infrastructure** — Git, GitHub Actions, Linux, AWS EC2
-- **API and AI tools** — Postman, LangChain
+- **API and AI tools** — Postman, LangChain, LangGraph
 
 [ariatapin@gmail.com](mailto:ariatapin@gmail.com)
